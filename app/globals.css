@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(0.98 0.01 60);
+  --foreground: oklch(0.2 0.02 40);
+  --card: oklch(0.99 0.005 60);
+  --card-foreground: oklch(0.2 0.02 40);
+  --popover: oklch(0.99 0.005 60);
+  --popover-foreground: oklch(0.2 0.02 40);
+  
+  /* Colores principales JJ Constructores - Azul del logo */
+  --primary: oklch(0.55 0.15 245); /* Azul principal #3b82f6 */
+  --primary-foreground: oklch(0.98 0.01 60);
+  
+  /* Colores secundarios ajustados */
+  --secondary: oklch(0.65 0.05 245); /* Azul más claro */
+  --secondary-foreground: oklch(0.15 0.02 245);
+  
+  --muted: oklch(0.94 0.015 245);
+  --muted-foreground: oklch(0.45 0.03 245);
+  
+  /* Accent igual al primary para consistencia */
+  --accent: oklch(0.55 0.15 245);
+  --accent-foreground: oklch(0.98 0.01 60);
+  
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.98 0.01 60);
+  --border: oklch(0.88 0.02 245);
+  --input: oklch(0.88 0.02 245);
+  --ring: oklch(0.55 0.15 245);
+  
+  /* Charts con tonos de azul */
+  --chart-1: oklch(0.55 0.15 245); /* Azul principal */
+  --chart-2: oklch(0.45 0.12 245); /* Azul oscuro */
+  --chart-3: oklch(0.65 0.10 245); /* Azul claro */
+  --chart-4: oklch(0.50 0.08 250); /* Azul-gris */
+  --chart-5: oklch(0.60 0.06 240); /* Azul suave */
+  
+  --radius: 0.25rem;
+  
+  /* Sidebar con colores JJ */
+  --sidebar: oklch(0.98 0.01 60);
+  --sidebar-foreground: oklch(0.15 0.02 245);
+  --sidebar-primary: oklch(0.55 0.15 245);
+  --sidebar-primary-foreground: oklch(0.98 0.01 60);
+  --sidebar-accent: oklch(0.92 0.02 245);
+  --sidebar-accent-foreground: oklch(0.15 0.02 245);
+  --sidebar-border: oklch(0.88 0.02 245);
+  --sidebar-ring: oklch(0.55 0.15 245);
+
+  /* Variables personalizadas JJ Constructores */
+  --jj-blue-50: oklch(0.96 0.02 245);
+  --jj-blue-100: oklch(0.92 0.04 245);
+  --jj-blue-500: oklch(0.55 0.15 245);
+  --jj-blue-600: oklch(0.50 0.18 245);
+  --jj-blue-900: oklch(0.25 0.12 245);
+}
+
+.dark {
+  --background: oklch(0.15 0.02 245);
+  --foreground: oklch(0.95 0.01 60);
+  --card: oklch(0.18 0.02 245);
+  --card-foreground: oklch(0.95 0.01 60);
+  --popover: oklch(0.18 0.02 245);
+  --popover-foreground: oklch(0.95 0.01 60);
+  
+  /* Primary en modo oscuro */
+  --primary: oklch(0.65 0.15 245);
+  --primary-foreground: oklch(0.15 0.02 245);
+  
+  --secondary: oklch(0.25 0.04 245);
+  --secondary-foreground: oklch(0.95 0.01 60);
+  --muted: oklch(0.22 0.02 245);
+  --muted-foreground: oklch(0.65 0.03 245);
+  --accent: oklch(0.65 0.15 245);
+  --accent-foreground: oklch(0.15 0.02 245);
+  --destructive: oklch(0.5 0.2 27);
+  --destructive-foreground: oklch(0.95 0.01 60);
+  --border: oklch(0.25 0.02 245);
+  --input: oklch(0.25 0.02 245);
+  --ring: oklch(0.65 0.15 245);
+  --chart-1: oklch(0.65 0.15 245);
+  --chart-2: oklch(0.55 0.12 245);
+  --chart-3: oklch(0.75 0.10 245);
+  --chart-4: oklch(0.60 0.08 250);
+  --chart-5: oklch(0.70 0.06 240);
+  --sidebar: oklch(0.18 0.02 245);
+  --sidebar-foreground: oklch(0.95 0.01 60);
+  --sidebar-primary: oklch(0.65 0.15 245);
+  --sidebar-primary-foreground: oklch(0.15 0.02 245);
+  --sidebar-accent: oklch(0.25 0.04 245);
+  --sidebar-accent-foreground: oklch(0.95 0.01 60);
+  --sidebar-border: oklch(0.25 0.02 245);
+  --sidebar-ring: oklch(0.65 0.15 245);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-playfair);
+  
+  /* Colores base */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  
+  /* Colores personalizados JJ */
+  --color-jj-blue-50: var(--jj-blue-50);
+  --color-jj-blue-100: var(--jj-blue-100);
+  --color-jj-blue-500: var(--jj-blue-500);
+  --color-jj-blue-600: var(--jj-blue-600);
+  --color-jj-blue-900: var(--jj-blue-900);
+  
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
